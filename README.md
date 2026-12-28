@@ -62,6 +62,7 @@ Useful guides and references for working with PDFs.
 - [PDF Association](https://www.pdfa.org) - Industry organization promoting PDF standards and best practices.
 - [PDF Specification](https://opensource.adobe.com/dc-acrobat-sdk-docs/standards/pdfstandards/pdf/PDF32000_2008.pdf) - Official ISO 32000 PDF specification by Adobe.
 - [PDF Explained (Book)](https://www.oreilly.com/library/view/pdf-explained/9781449321581/) - Comprehensive guide to the PDF file format by John Whitington.
+- [SnapHTML HTML-to-PDF example](https://snaphtml.one/html-to-pdf#download-example) - A downloadable fictional invoice in source HTML and rendered PDF, with print settings for comparing the files.
 
 ---
 
